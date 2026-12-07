@@ -2,3 +2,4 @@ input*.txt
 pkg/
 .vscode/
 template/
+node_modules/
