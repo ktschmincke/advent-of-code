@@ -7,7 +7,7 @@ import (
 	"strings"
 )
 
-//go:embed input.txt
+//go:embed input-test.txt
 var input string
 
 func main() {
